@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import WorkTiles from '../components/WorkTiles.astro';
 import { Image } from 'astro:assets';
 import { calLinks } from '../data/site';
-import podcastRender from '../assets/podcast/podcast-render.jpg';
+import podcastStudio from '../assets/podcast/podcast-studio.jpg';
 import FaqList from '../components/FaqList.astro';
 import BookingCard from '../components/BookingCard.astro';
 import { allFaqs } from '../data/faq';
@@ -32,27 +32,23 @@ const included = [
   </div>
 
   <!-- Gallery -->
-  <!-- TODO: swap the CGI render for real photos and a sample episode once the room is revealed -->
   <section class="container-kcs grid gap-6 pb-16 pt-8 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
     <figure class="relative m-0 overflow-hidden rounded-lg bg-raised">
       <Image
-        src={podcastRender}
-        alt="CGI render of the Kent Content Studios podcast studio: sofa and armchair set with softbox lighting, cameras and plants"
-        widths={[700, 1100, 1448]}
+        src={podcastStudio}
+        alt="The Kent Content Studios podcast studio: cream sofa and armchair around a wooden coffee table, with mics on boom arms, Sony cameras, a lantern softbox and olive trees"
+        widths={[700, 1100, 1600, 2200]}
         sizes="(min-width: 1024px) 60vw, 100vw"
         loading="eager"
         class="aspect-[4/3] h-full w-full object-cover"
       />
-      <span class="absolute left-4 top-4 rounded-md bg-ink/85 px-2.5 py-1.5 text-[11px] font-bold tracking-wider text-white">
-        CGI RENDER
-      </span>
     </figure>
     <div class="flex flex-col justify-center gap-4 rounded-lg border border-line-strong border-t-[3px] border-t-red bg-panel p-8">
-      <span class="text-xs font-bold tracking-wider text-red-bright">FIRST LOOK</span>
-      <h2 class="heading-display text-5xl">The real room drops <span class="text-red">next week.</span></h2>
+      <span class="text-xs font-bold tracking-wider text-red-bright">OPEN NOW</span>
+      <h2 class="heading-display text-5xl">Come and see it <span class="text-red">for yourself.</span></h2>
       <p class="leading-relaxed text-muted">
-        This is a CGI render of the podcast studio. We're putting the finishing touches on the real thing now, and it's
-        going to look just like this. Real photos and a sample episode land next week.
+        Lit, mic'd and ready to roll. Book a free 20-minute tour, sit on the set and talk us through your show before you
+        commit.
       </p>
       <a href={calLinks.tour} class="self-start text-sm font-semibold uppercase tracking-wide text-red-bright hover:text-white"
         >Book a free tour <span class="arrow">→</span></a
